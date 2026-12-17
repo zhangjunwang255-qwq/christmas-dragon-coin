@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Unwrap a Christmas parcel and turn the tree to discover Dragon Coin Shop’s silver coins and Dragon cards.">
+<meta name="theme-color" content="#430315"><title>Dragon Coin Shop · 圣诞来信</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;background:#28010e;color:#fff1d2;font:16px -apple-system,BlinkMacSystemFont,system-ui,"PingFang SC",sans-serif}
+body{--gold:#f7d391;--cream:#fff3dc;--s:min(99vw,71svh,920px);--mid:50%;--top:max(18px,env(safe-area-inset-top));overscroll-behavior:none}
+button,a{display:inline-flex;justify-content:center;align-items:center;gap:8px;border:1px solid #f0c88766;background:#4b081789;padding:11px 19px;min-height:44px;border-radius:32px;color:#ffedcd;font:inherit;font-size:14px;text-decoration:none;cursor:pointer;transition:background .18s,border-color .18s,transform .2s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button:hover,a:hover{background:#811c24bb;border-color:#e9c885}button:active,a:active{transform:scale(.965)}
+button:focus-visible,a:focus-visible,section:focus-visible{outline:2px solid #fff1c9;outline-offset:4px}
+svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.gold{background:linear-gradient(155deg,#ffefbd,#ffd18c 62%,#ebb062);color:#561021;box-shadow:inset 0 1px 2px #fff8d2,0 6px 25px #22020846,0 0 26px #f3aa2322;border-color:#ffedb5;font-weight:650}
+.gold:hover{background:linear-gradient(135deg,#fff0c6,#fad487)}
+[hidden]{display:none!important}main{position:relative;height:100vh;height:100svh;min-height:570px;isolation:isolate;overflow:hidden;user-select:none;-webkit-user-select:none;text-align:center;background:radial-gradient(ellipse at 50% 48%,#bd452d 0%,#921c20 23%,#610815 51%,#3e0212 76%,#21000e 110%)}
+nav{display:flex;align-items:center;gap:9px;position:absolute;z-index:8;top:var(--top);left:clamp(16px,3vw,50px);right:clamp(16px,3vw,50px)}
+nav button,.round{background:#36000d47;backdrop-filter:blur(8px);border-color:#edc88461}
+.round{width:42px;height:42px;min-height:0;padding:0;font-weight:600}
+#music{min-height:42px;padding:8px 15px}#lang{font:600 13px Georgia,serif}
+#wordmark{margin-right:auto;display:flex;align-items:center;gap:11px;font:small-caps 18px Georgia,serif;letter-spacing:.8px;text-align:left;color:#f9db9e}
+#wordmark svg{width:39px;height:39px;stroke-width:1.15}
+header{position:absolute;top:calc(var(--mid) - var(--s)*.50);width:100%;pointer-events:none;transition:transform .65s,opacity .4s;z-index:5}
+header img{display:block;width:min(67vw,62svh,800px);margin:auto;filter:drop-shadow(0 4px 7px #4b041297)}
+header p{display:flex;justify-content:center;align-items:center;gap:16px;font-size:clamp(12px,1.6svh,16px);font-weight:400;letter-spacing:3.5px;color:var(--gold);margin:6px auto;text-shadow:0 2px 5px #47011c}
+header p:before,header p:after{content:'';width:56px;height:1px;background:linear-gradient(90deg,transparent,#ffcb7ba1)}header p:after{transform:scaleX(-1)}
+#dust,#burst{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#burst{z-index:6}
+#plinth{position:absolute;pointer-events:none;left:50%;top:calc(var(--mid) + var(--s)*.3);width:calc(var(--s)*1.66);height:max(75%,var(--s));transform:translate(-50%,-15.5%);z-index:1}
+#plinth img{width:100%;height:100%;display:block;mask-image:linear-gradient(#000 0%,#000 21%,#0009 34%,transparent 54%)}
+#plinth:after{content:"";position:absolute;inset:15.5% 0 0;z-index:-1;background:linear-gradient(90deg,#20000a,#430212 48%,#1b0008)}
+#shade{position:absolute;left:50%;top:calc(var(--mid) + var(--s)*.293);width:calc(var(--s)*.74);height:calc(var(--s)*.153);translate:-50% -50%;background:radial-gradient(#17000aba 0,#220009aa 25%,transparent 70%);z-index:2}
+section{position:absolute;top:var(--mid);left:50%;width:var(--s);height:var(--s);transform:translate(-50%,-50%);touch-action:none;cursor:grab;z-index:4;border-radius:24px}
+section:active{cursor:grabbing}
+#view,#fallback{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+#seal{--fraction:0%;position:absolute;top:39.05%;left:18.65%;width:62.7%;height:40px;transform:translateY(-50%);display:flex;align-items:center;pointer-events:none}
+#seal:before,#seal:after{position:absolute;content:"";width:100%;height:2px;background:repeating-linear-gradient(90deg,#fffbd3 0px 6px,transparent 6px 11px)}
+#seal:after{height:4px;background:#57351c;width:var(--fraction)}
+#handle{z-index:1;position:absolute;left:var(--fraction);width:41px;height:41px;background:linear-gradient(145deg,#fff4c3,#e6a445);box-shadow:0 1px 13px #81420a;transform:translateX(-50%);display:grid;place-items:center;border:2px solid #fffad9;color:#753212;border-radius:100%}
+#handle:after{content:'';position:absolute;inset:-1px;border:2px solid #ffe79d;border-radius:50%;animation:call 1.6s ease-out infinite}
+@keyframes call{to{opacity:0;transform:scale(1.8)}}
+footer{position:absolute;display:flex;flex-direction:column;align-items:center;top:calc(var(--mid) + var(--s)*.383);width:100%;z-index:7;pointer-events:none}
+footer :is(button,a){pointer-events:auto}
+#hint{font-size:clamp(13px,1.75svh,17px);color:#fff0d2;letter-spacing:.9px;min-height:24px;text-shadow:0 1px 4px #37040d;display:flex;align-items:center;gap:9px}
+#hint svg{color:var(--gold);width:24px;height:24px}
+#actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:clamp(9px,1.85svh,22px) 8px 0}
+#actions button{font-size:clamp(14px,1.85svh,18px);min-height:clamp(44px,6.25svh,59px);padding:9px clamp(17px,2.35vw,38px);letter-spacing:.8px}
+#actions .gold{min-width:min(160px,46vw)}
+#deadline{position:absolute;bottom:max(14px,env(safe-area-inset-bottom));width:100%;color:#f1ce9cd9;font-size:12px;letter-spacing:1px;pointer-events:none;z-index:8}
+main[data-mode=label] header,main[data-mode=zoom] header{opacity:0}
+main[data-mode=opening] header,main[data-mode=tree] header{transform:translateY(calc(var(--s)*-.085)) scale(.67)}
+main[data-mode=opening] header p,main[data-mode=tree] header p{visibility:hidden}
+main[data-mode=tree] section,main[data-mode=seal] section{cursor:pointer}
+dialog{width:min(90vw,460px);background:linear-gradient(150deg,#641321,#350611);padding:30px 28px 25px;border-radius:26px;color:#fff2dd;text-align:center;max-height:90svh;border:1px solid #fecb8687;box-shadow:0 16px 100px #120008b0;overscroll-behavior:contain}
+dialog::backdrop{background:#130006ba;backdrop-filter:blur(9px)}
+#close{position:absolute;right:14px;top:14px;font-size:25px;font-weight:300}
+h2{font:normal 25px Georgia,"Songti SC",serif;color:#ffdda6;letter-spacing:1px;margin:14px 15px 20px}
+#detail h2{font-size:23px;margin:10px 0 9px}
+dialog p{line-height:1.72;font-size:15px;margin:7px auto 15px}
+#instructions{text-align:left}#instructions p{padding:0 2px 10px;border-bottom:1px solid #f7c1782b}
+#instructions strong{color:var(--gold);display:block;margin-bottom:3px}
+#detail figure{height:min(29svh,226px);position:relative;margin:18px 0 4px;display:flex;justify-content:center;align-items:center;touch-action:pan-y}
+#detail figure img{height:100%;width:72%;object-fit:contain;filter:drop-shadow(0 9px 10px #22040aa1);pointer-events:none}
+#detail figure button{position:absolute;left:-9px}
+#detail figure button:last-child{left:auto;right:-9px}
+#reverse{font-size:12px;padding:5px 14px;min-height:30px}
+#price{font-size:18px;color:var(--gold);font-weight:600}
+#shop{width:100%;font-size:16px;padding:13px}
+#terms{font-size:12px;color:#f7dab1;margin:12px 0 0}
+#dots{display:flex;justify-content:center;gap:2px}
+#dots button{height:27px;width:26px;min-height:0;display:grid;place-items:center;border:none;background:none;padding:0}
+#dots button:after{content:'';width:6px;height:6px;background:#ffdf9b44;border-radius:50%}
+#dots .active:after{width:15px;border-radius:8px;background:#ffdf9b}
+#load{position:absolute;inset:0;display:grid;place-items:center;z-index:10;background:#580e1d;pointer-events:auto}
+#all{position:absolute;top:16px;left:16px;height:36px;font-size:13px;min-height:0;padding:5px 10px;border-color:#f0c88733}
+#collectionTitle{margin:12px auto 20px;font-size:22px}
+#gifts{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+#gifts button{border-radius:16px;display:flex;flex-direction:column;padding:14px 5px;gap:7px;background:linear-gradient(155deg,#ffd9b01a,#30041355);font-size:14px}
+#gifts button:hover{background-color:#982f2c}
+#gifts strong{color:var(--gold)}
+#gifts img{height:clamp(75px,16svh,143px);width:92%;object-fit:contain;filter:drop-shadow(0 7px 5px #310618a1)}
+#gifts img.coin,#detail figure img.coin{width:auto;aspect-ratio:1;border-radius:50%;max-width:70%;height:auto;max-height:100%;box-shadow:0 6px 18px #21020775}
+#gifts img.coin{width:min(80%,16svh,143px)}
+#conditions{font-size:12px;color:#f7dab1;margin:15px 0 0}
+@media(max-width:680px){
+ #all{top:15px;left:13px}
+ #dots{margin-top:2px}
+ #gifts{gap:9px}
+ #gifts button{font-size:13px}
+ #gifts img{height:clamp(70px,24vw,125px)}
+ #gifts img.coin{width:min(91%,24vw,125px)}
+ body{--s:min(101vw,64svh);--mid:49%}
+ nav{gap:6px}nav .round,#music{width:37px;height:37px;min-height:0;padding:0;border-radius:99px}#music span{display:none}
+ #wordmark{font-size:14px;gap:6px;letter-spacing:0}#wordmark svg{width:32px;height:32px}
+ header{top:calc(var(--mid) - var(--s)*.58)}header img{width:82vw;max-width:400px}header p{font-size:12px;letter-spacing:2px;gap:12px}
+ #actions{gap:8px;margin-top:15px}
+ #actions button{font-size:14px;padding:10px 17px;min-height:47px;letter-spacing:0}
+ #actions .gold{min-width:0;padding:10px 24px}
+ footer{top:calc(var(--mid) + var(--s)*.402)}
+ #hint{letter-spacing:.2px}
+ #deadline{font-size:11px;letter-spacing:.3px;bottom:max(23px,env(safe-area-inset-bottom))}
+ main[data-mode=tree] header,main[data-mode=opening] header{transform:translateY(-3%) scale(.83)}
+ dialog{padding:20px}
+}
+@media(max-height:680px){
+ body{--s:min(93vw,63svh);--mid:48%}
+ footer{top:calc(var(--mid) + var(--s)*.384)}
+ #actions{margin-top:7px}
+ #deadline{bottom:9px}
+ header img{max-width:62svh}header p{font-size:11px;margin:4px auto}
+ header{top:calc(var(--mid) - var(--s)*.61)}
+}
+@media(max-width:680px) and (min-height:681px){
+ main[data-mode=tree] header,main[data-mode=opening] header{transform:translateY(-10%) scale(.8)}
+}
+@media(max-height:540px) and (min-width:560px){
+ main{min-height:345px}body{--s:79svh;--mid:47%}nav{top:9px}
+ header{left:4%;top:38%;width:22%}header img{width:100%}header p{letter-spacing:0;font-size:10px}header p:before,header p:after{display:none}
+ footer{left:auto;right:1%;width:25%;top:26%}#actions{flex-direction:column}#actions button{min-height:32px;font-size:13px;padding:7px 12px}
+ #actions .gold{min-width:0}#hint{font-size:12px}
+}
+@media(max-width:380px){
+ #actions button,#actions .gold{padding-inline:12px;font-size:13px;gap:5px}
+ #actions{gap:6px}
+ #deadline{font-size:10px}
+ #all{font-size:11px;padding:5px 7px}
+ #collectionTitle{font-size:18px}
+ #gifts button{font-size:12px}
+ #dots button{width:21px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
+</style></head>
+<body>
+<main id="page">
+<canvas id="dust" aria-hidden="true"></canvas>
+<nav><div id="wordmark"><svg viewBox="0 0 40 40"><g stroke="#edc487" fill="none"><circle cx="20" cy="20" r="18.8"/><circle cx="20" cy="20" r="15.4" stroke-dasharray="1 2"/><path d="M20 7L20 33 M8.74 13.5L31.26 26.5 M8.74 26.5L31.26 13.5 M16 10 L20 14 L24 10 M16 30 L20 26 L24 30 M9 18 L14 16.55 L12 11 M31 22 L26 23.45 L28 29 M9 22 L14 23.45 L12 29 M31 18 L26 16.55 L28 11"/></g></svg>Dragon Coin Shop</div>
+<button class="round" id="lang"></button><button id="music"></button><button class="round" id="help">?</button></nav>
+<header><img alt="Merry Christmas" id="title"><p id="tag"></p></header>
+<div id="plinth"><img alt="" id="velvet"></div><div id="shade"></div>
+<section id="stage" tabindex="0" role="group"><canvas id="view"></canvas><img id="fallback" hidden alt=""><div id="seal" role="progressbar" aria-valuemin="0" aria-valuemax="100" hidden><div id="handle"><svg viewBox="0 0 24 24"><path d="m5 12h14m-6-6 6 6-6 6"/></svg></div></div></section>
+<canvas id="burst" aria-hidden="true"></canvas>
+<footer><div id="hint" role="status"></div><div id="actions"></div></footer>
+<div id="deadline"></div>
+<div id="load">✦</div></main>
+<dialog id="modal" aria-labelledby="dialogTitle">
+<button class="round" id="close">×</button>
+<div id="guide"><h2 id="dialogTitle"></h2><div id="instructions"></div><button class="gold" id="understood"></button></div>
+<div id="collection" hidden><h2 id="collectionTitle"></h2><div id="gifts"></div><p id="conditions"></p></div>
+<div id="detail"><button id="all"></button><div id="dots"></div><figure id="photo"><button class="round" id="prev">‹</button><img id="item"><button class="round" id="next">›</button></figure><button id="reverse"></button><h2 id="productName"></h2><div id="price"></div><p id="benefit"></p><a id="shop" class="gold" target="_blank" rel="noopener noreferrer"></a><p id="terms"></p></div>
+</dialog>
+<script src="parcel.js"></script>
+<!--
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+-->
+</body></html>
