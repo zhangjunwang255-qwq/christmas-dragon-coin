@@ -18,7 +18,7 @@ nav button,.round{background:#36000d47;backdrop-filter:blur(8px);border-color:#e
 .round{width:42px;height:42px;min-height:0;padding:0;font-weight:600}
 #music{min-height:42px;padding:8px 15px}#lang{font:600 13px Georgia,serif}
 #wordmark{margin-right:auto;display:flex;align-items:center;gap:11px;font:small-caps 18px Georgia,serif;letter-spacing:.8px;text-align:left;color:#f9db9e}
-#wordmark svg{width:39px;height:39px;stroke-width:1.15}
+#wordmark .official-mark{display:grid;place-items:center;width:40px;height:40px;flex:none;border-radius:50%;color:white;background:#b59b4c;background:linear-gradient(135deg,oklch(.75 .12 85),oklch(.55 .12 85));font:700 20px/1 "Cinzel","Songti SC","Noto Serif CJK SC",serif;letter-spacing:0}
 header{position:absolute;top:calc(var(--mid) - var(--s)*.50);width:100%;pointer-events:none;transition:transform .65s,opacity .4s;z-index:5}
 header img{display:block;width:min(67vw,62svh,800px);margin:auto;filter:drop-shadow(0 4px 7px #4b041297)}
 header p{display:flex;justify-content:center;align-items:center;gap:16px;font-size:clamp(12px,1.6svh,16px);font-weight:400;letter-spacing:3.5px;color:var(--gold);margin:6px auto;text-shadow:0 2px 5px #47011c}
@@ -151,7 +151,7 @@ dialog p{line-height:1.72;font-size:15px;margin:7px auto 15px}
  #gifts img.coin{width:min(91%,24vw,125px)}
  body{--s:min(101vw,64svh);--mid:49%}
  nav{gap:6px}nav .round,#music{width:37px;height:37px;min-height:0;padding:0;border-radius:99px}#music span{display:none}
- #wordmark{font-size:14px;gap:6px;letter-spacing:0}#wordmark svg{width:32px;height:32px}
+ #wordmark{font-size:14px;gap:6px;letter-spacing:0}#wordmark .official-mark{width:34px;height:34px;font-size:18px}
  header{top:calc(var(--mid) - var(--s)*.58)}header img{width:82vw;max-width:400px}header p{font-size:12px;letter-spacing:2px;gap:12px}
  #actions{gap:8px;margin-top:15px}
  #actions button{font-size:14px;padding:10px 17px;min-height:47px;letter-spacing:0}
@@ -193,7 +193,7 @@ dialog p{line-height:1.72;font-size:15px;margin:7px auto 15px}
 <body>
 <main id="page">
 <canvas id="dust" aria-hidden="true"></canvas>
-<nav><div id="wordmark"><svg viewBox="0 0 40 40"><g stroke="#edc487" fill="none"><circle cx="20" cy="20" r="18.8"/><circle cx="20" cy="20" r="15.4" stroke-dasharray="1 2"/><path d="M20 7L20 33 M8.74 13.5L31.26 26.5 M8.74 26.5L31.26 13.5 M16 10 L20 14 L24 10 M16 30 L20 26 L24 30 M9 18 L14 16.55 L12 11 M31 22 L26 23.45 L28 29 M9 22 L14 23.45 L12 29 M31 18 L26 16.55 L28 11"/></g></svg>Dragon Coin Shop</div>
+<nav><div id="wordmark"><span class="official-mark" lang="zh-Hant" aria-hidden="true">龍</span>Dragon Coin Shop</div>
 <button class="round" id="lang"></button><button id="music"></button><button class="round" id="help">?</button></nav>
 <header><img alt="Merry Christmas" id="title"><p id="tag"></p></header>
 <div id="plinth" aria-hidden="true"><div class="legs"></div></div><div id="shade" aria-hidden="true"></div>
