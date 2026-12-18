@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Unwrap a Christmas parcel and turn the tree to discover Dragon Coin Shop’s silver coins and Dragon cards.">
-<meta name="theme-color" content="#430315"><title>Dragon Coin Shop · 圣诞来信</title>
+<meta name="theme-color" content="#420d21"><title>Dragon Coin Shop · 圣诞来信</title>
 <style>
 *{box-sizing:border-box}html,body{margin:0;width:100%;background:#28010e;color:#fff1d2;font:16px -apple-system,BlinkMacSystemFont,system-ui,"PingFang SC",sans-serif}
 body{--gold:#f7d391;--cream:#fff3dc;--s:min(99vw,71svh,920px);--mid:50%;--top:max(18px,env(safe-area-inset-top));overscroll-behavior:none}
@@ -10,9 +10,9 @@ button,a{display:inline-flex;justify-content:center;align-items:center;gap:8px;b
 button:hover,a:hover{background:#811c24bb;border-color:#e9c885}button:active,a:active{transform:scale(.965)}
 button:focus-visible,a:focus-visible,section:focus-visible{outline:2px solid #fff1c9;outline-offset:4px}
 svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
-.gold{background:linear-gradient(155deg,#ffefbd,#ffd18c 62%,#ebb062);color:#561021;box-shadow:inset 0 1px 2px #fff8d2,0 6px 25px #22020846,0 0 26px #f3aa2322;border-color:#ffedb5;font-weight:650}
-.gold:hover{background:linear-gradient(135deg,#fff0c6,#fad487)}
-[hidden]{display:none!important}main{position:relative;height:100vh;height:100svh;min-height:570px;isolation:isolate;overflow:hidden;user-select:none;-webkit-user-select:none;text-align:center;background:radial-gradient(ellipse at 50% 48%,#bd452d 0%,#921c20 23%,#610815 51%,#3e0212 76%,#21000e 110%)}
+.gold{background:linear-gradient(155deg,#fff3d9,#efd1a3 62%,#dba978);color:#561021;box-shadow:inset 0 1px 2px #fff8d2,0 6px 25px #22020846,0 0 26px #f3aa2322;border-color:#ffedb5;font-weight:650}
+.gold:hover{background:linear-gradient(135deg,#fff4de,#eecb9f)}
+[hidden]{display:none!important}main{position:relative;height:100vh;height:100svh;min-height:570px;isolation:isolate;overflow:hidden;user-select:none;-webkit-user-select:none;text-align:center;background:radial-gradient(ellipse at 50% 48%,#ac4b4f 0%,#842934 23%,#5d1527 51%,#3b0b20 76%,#230716 110%)}
 nav{display:flex;align-items:center;gap:9px;position:absolute;z-index:8;top:var(--top);left:clamp(16px,3vw,50px);right:clamp(16px,3vw,50px)}
 nav button,.round{background:#36000d47;backdrop-filter:blur(8px);border-color:#edc88461}
 .round{width:42px;height:42px;min-height:0;padding:0;font-weight:600}
@@ -25,8 +25,8 @@ header p{display:flex;justify-content:center;align-items:center;gap:16px;font-si
 header p:before,header p:after{content:'';width:56px;height:1px;background:linear-gradient(90deg,transparent,#ffcb7ba1)}header p:after{transform:scaleX(-1)}
 #dust,#burst{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#burst{z-index:6}
 #plinth{position:absolute;pointer-events:none;left:50%;top:calc(var(--mid) + var(--s)*.3);width:calc(var(--s)*1.66);height:max(75%,var(--s));transform:translate(-50%,-15.5%);z-index:1}
-#plinth img{width:100%;height:100%;display:block;mask-image:linear-gradient(#000 0%,#000 21%,#0009 34%,transparent 54%)}
-#plinth:after{content:"";position:absolute;inset:15.5% 0 0;z-index:-1;background:linear-gradient(90deg,#20000a,#430212 48%,#1b0008)}
+#plinth img{width:100%;height:100%;display:block;filter:saturate(.83) hue-rotate(-7deg);mask-image:linear-gradient(#000 0%,#000 21%,#0009 34%,transparent 54%)}
+#plinth:after{content:"";position:absolute;inset:15.5% 0 0;z-index:-1;background:linear-gradient(90deg,#230b16,#451525 48%,#1e0915)}
 #shade{position:absolute;left:50%;top:calc(var(--mid) + var(--s)*.293);width:calc(var(--s)*.74);height:calc(var(--s)*.153);translate:-50% -50%;background:radial-gradient(#17000aba 0,#220009aa 25%,transparent 70%);z-index:2}
 section{position:absolute;top:var(--mid);left:50%;width:var(--s);height:var(--s);transform:translate(-50%,-50%);touch-action:none;cursor:grab;z-index:4;border-radius:24px}
 section:active{cursor:grabbing}
@@ -34,7 +34,7 @@ section:active{cursor:grabbing}
 #seal{--fraction:0%;position:absolute;top:39.05%;left:18.65%;width:62.7%;height:40px;transform:translateY(-50%);display:flex;align-items:center;pointer-events:none}
 #seal:before,#seal:after{position:absolute;content:"";width:100%;height:2px;background:repeating-linear-gradient(90deg,#fffbd3 0px 6px,transparent 6px 11px)}
 #seal:after{height:4px;background:#57351c;width:var(--fraction)}
-#handle{z-index:1;position:absolute;left:var(--fraction);width:41px;height:41px;background:linear-gradient(145deg,#fff4c3,#e6a445);box-shadow:0 1px 13px #81420a;transform:translateX(-50%);display:grid;place-items:center;border:2px solid #fffad9;color:#753212;border-radius:100%}
+#handle{z-index:1;position:absolute;left:var(--fraction);width:41px;height:41px;background:linear-gradient(145deg,#fff4da,#d6a570);box-shadow:0 1px 13px #81420a;transform:translateX(-50%);display:grid;place-items:center;border:2px solid #fffad9;color:#753212;border-radius:100%}
 #handle:after{content:'';position:absolute;inset:-1px;border:2px solid #ffe79d;border-radius:50%;animation:call 1.6s ease-out infinite}
 @keyframes call{to{opacity:0;transform:scale(1.8)}}
 footer{position:absolute;display:flex;flex-direction:column;align-items:center;top:calc(var(--mid) + var(--s)*.383);width:100%;z-index:7;pointer-events:none}
@@ -49,7 +49,7 @@ main[data-mode=label] header,main[data-mode=zoom] header{opacity:0}
 main[data-mode=opening] header,main[data-mode=tree] header{transform:translateY(calc(var(--s)*-.085)) scale(.67)}
 main[data-mode=opening] header p,main[data-mode=tree] header p{visibility:hidden}
 main[data-mode=tree] section,main[data-mode=seal] section{cursor:pointer}
-dialog{width:min(90vw,460px);background:linear-gradient(150deg,#641321,#350611);padding:30px 28px 25px;border-radius:26px;color:#fff2dd;text-align:center;max-height:90svh;border:1px solid #fecb8687;box-shadow:0 16px 100px #120008b0;overscroll-behavior:contain}
+dialog{width:min(90vw,460px);background:linear-gradient(150deg,#65233a,#35101f);padding:30px 28px 25px;border-radius:26px;color:#fff2dd;text-align:center;max-height:90svh;border:1px solid #fecb8687;box-shadow:0 16px 100px #120008b0;overscroll-behavior:contain}
 dialog::backdrop{background:#130006ba;backdrop-filter:blur(9px)}
 #close{position:absolute;right:14px;top:14px;font-size:25px;font-weight:300}
 h2{font:normal 25px Georgia,"Songti SC",serif;color:#ffdda6;letter-spacing:1px;margin:14px 15px 20px}
